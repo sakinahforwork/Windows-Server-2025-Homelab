@@ -1,0 +1,72 @@
+## Active Directory (AD) Organizational Unit & User Setup
+
+This guide documents the setup of Organizational Units (OUs) and user accounts in Active Directory Users and Computers (ADUC) on Windows Server 2025 Standard Evaluation (domainserver01.local).
+
+
+### Environment Overview
+
+*  OS: Windows Server 2025 Standard Evaluation
+*  Host / Hypervisor: Hyper-V (MISSAKINAH)
+*  Domain: domainserver01.local
+
+
+
+### Step-by-Step Configuration
+
+### 1. Open Active Directory Users and Computers (ADUC)
+
+* Open Server Manager.
+*  In the top-right navigation bar, click Tools > Active Directory Users and Computers.
+
+![Project_screenshot](Screenshots/20.Open-ADUC.png)
+
+
+
+### 2. Create the Root Homelab Organizational Unit (OU)
+
+* In the left navigation pane of ADUC, expand the domain (domainserver01.local).
+
+![Project_screenshot](Screenshots/21.Create-new-OU-for-homelab.png)
+
+* Right-click domainserver01.local and select New > Organizational Unit.
+
+* Name the parent OU **sakinah.homelab**.
+
+![Project_screenshot](Screenshots/21.Create-new-OU-for-homelab.png)
+
+
+
+
+### 3. Create Department Sub-OUs
+
+* Right-click the newly created sakinah.homelab OU and select New > Organizational Unit.
+* Repeat this process to build out the organizational structure with the following sub-OUs:
+
+&#x09;* HR Department
+&#x09;* Sales Department
+&#x09;* IT Department
+&#x09;* Computers
+
+
+![Project_screenshot](Screenshots/22.Create-new-subOUs.png)
+
+
+
+![Project_screenshot](Screenshots/23.Create-new-subOUs-2.png)
+
+
+
+### 4. Provision Department Users
+
+1. Right-click a target department OU (e.g., HR Department) and select New > User.
+2. Verify the container path at the top of the New Object - User wizard reads domainserver01.local/sakinah.homelab/HR Department.
+3. Fill in the user account details:
+	• First name: Maria
+	• Last name: Jion
+	• Full name: Maria Jion
+	• User logon name: mariajion@domainserver01.local
+	• User logon name (pre-Windows 2000): DOMAINSERVER01\mariajion
+4. Click Next to configure the user's password and account options (such as User must change password at next logon or Password never expires), then click Finish.
+
+![Project_screenshot](Screenshots/25.Create-new-user-2.png)
+
