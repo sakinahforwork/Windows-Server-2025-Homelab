@@ -1,0 +1,4 @@
+FirstName,LastName,SamAccountName,Email,Title,Department,OU,Groups,Password
+Ahmad,Razak,arazak,arazak@contoso.com,Sales Executive,Sales,"OU=Sales,OU=Users,DC=contoso,DC=com",SG-Sales;VPN-Users,
+Siti,Aminah,saminah,saminah@contoso.com,HR Officer,HR,"OU=HR,OU=Users,DC=contoso,DC=com",SG-HR,
+Lee,Wei Ming,lweiming,lweiming@contoso.com,Accountant,Finance,"OU=Finance,OU=Users,DC=contoso,DC=com",SG-Finance,

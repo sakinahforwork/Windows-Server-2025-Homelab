@@ -1,0 +1,6 @@
+FirstName,LastName,SamAccountName,Email,Title,Department,OU,Password
+Aisyah,Rahman,arahman,arahman@domainserver01.local,HR Manager,HR,"OU=HR Department,OU=sakinah.homelab,DC=domainserver01,DC=local",
+Farid,Hakim,fhakim,fhakim@domainserver01.local,HR Executive,HR,"OU=HR Department,OU=sakinah.homelab,DC=domainserver01,DC=local",
+Nurul,Izzati,nizzati,nizzati@domainserver01.local,Recruitment Officer,HR,"OU=HR Department,OU=sakinah.homelab,DC=domainserver01,DC=local",
+Daniel,Tan,dtan,dtan@domainserver01.local,Payroll Officer,HR,"OU=HR Department,OU=sakinah.homelab,DC=domainserver01,DC=local",
+Mariam,Yusof,myusof,myusof@domainserver01.local,HR Assistant,HR,"OU=HR Department,OU=sakinah.homelab,DC=domainserver01,DC=local",
